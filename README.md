@@ -1,35 +1,71 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jaytyagiwithai-wq/jaytyagiwithai-wq/main/assets/13626.gif" alt="Animated AI visual" width="500" />
+  <img src="./assets/lizard-freck.gif" alt="Animated lizard" width="260" />
 </p>
 
 <h1 align="center">Jay Tyagi</h1>
 
-<p align="center"><strong>Founder · AI systems builder · Product engineer</strong></p>
+<p align="center"><em>Founder · AI systems builder · product engineer</em></p>
 
 <p align="center">
-  <a href="https://cognlay.com"><img src="https://img.shields.io/badge/Building-Cognlay-0B1320?style=for-the-badge&logo=lightning&logoColor=66E3C4" alt="Building Cognlay" /></a>
-  <a href="https://github.com/jaytyagiwithai-wq"><img src="https://img.shields.io/badge/Based_in-India-0B1320?style=for-the-badge&logo=googlemaps&logoColor=66E3C4" alt="Based in India" /></a>
-  <a href="mailto:support@cognlay.com"><img src="https://img.shields.io/badge/Contact-Email-0B1320?style=for-the-badge&logo=gmail&logoColor=66E3C4" alt="Contact Jay" /></a>
+  <a href="https://cognlay.com">Cognlay</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jaytyagiwithai-wq">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:support@cognlay.com">Email</a>
 </p>
 
-## I build systems that hold up after the demo
+<hr />
 
-I turn ambitious product ideas into useful software: AI-native applications, dependable backends, and the operational layer around them. My focus is the part that comes after the first impressive prototype—clear workflows, measurable outcomes, observable failures, and safe automation.
+## I build useful systems
 
-Right now I’m building [Cognlay](https://cognlay.com), an outbound system that learns from lead, reply, and meeting outcomes to help teams book better meetings.
+I turn ambitious product ideas into AI-native software that people can actually use. I care about the layer after the demo: clear workflows, measurable outcomes, observable failures, and automation that can be trusted.
+
+### Currently building
+
+[**Cognlay**](https://cognlay.com) — an outbound system that learns from lead, reply, and meeting outcomes to help teams book better meetings.
 
 ## Selected work
 
-| Project | What it shows |
-| --- | --- |
-| [**Cognlay**](https://cognlay.com) | AI-assisted outbound workflows that learn from real outcomes. |
-| [**ImpactOS**](https://github.com/jaytyagiwithai-wq/ImpactOS) | Traceable change-impact investigations for engineering teams. |
-| [**DispatchFlow**](https://github.com/jaytyagiwithai-wq/DispatchFlow) | Multi-tenant dispatch with idempotency, retries, and reconciliation. |
-| [**ToolDock**](https://github.com/jaytyagiwithai-wq/tooldock_2.0) | One typed function exposed as a CLI, REST API, and MCP tool. |
-| [**otel-inv**](https://github.com/jaytyagiwithai-wq/otel-inv) | An observability lab for tracing a real FastAPI service end to end. |
-| [**RAG experiments**](https://github.com/jaytyagiwithai-wq/rag-experiments) | Basic, hybrid, semantic-chunking, and contextual-compression retrieval. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jaytyagiwithai-wq/ImpactOS">ImpactOS</a></h3>
+      <p>Traceable change-impact investigations for engineering teams.</p>
+      <sub>Next.js · FastAPI · pgvector · OpenTelemetry</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jaytyagiwithai-wq/DispatchFlow">DispatchFlow</a></h3>
+      <p>Multi-tenant dispatch with idempotency, retries, and reconciliation.</p>
+      <sub>TypeScript · PostgreSQL · event-driven services</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jaytyagiwithai-wq/tooldock_2.0">ToolDock</a></h3>
+      <p>One typed function exposed as a CLI, REST API, and MCP tool.</p>
+      <sub>Python · FastAPI · Pydantic · MCP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jaytyagiwithai-wq/otel-inv">otel-inv</a></h3>
+      <p>An observability lab for tracing a real FastAPI service end to end.</p>
+      <sub>FastAPI · ClickHouse · Grafana · OpenTelemetry</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jaytyagiwithai-wq/rag-experiments">RAG experiments</a></h3>
+      <p>Basic, hybrid, semantic-chunking, and contextual-compression retrieval.</p>
+      <sub>Python · Chroma · LangChain · DSPy</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://cognlay.com">Cognlay</a></h3>
+      <p>AI-assisted outbound workflows built around real business feedback.</p>
+      <sub>Product · agents · automation · analytics</sub>
+    </td>
+  </tr>
+</table>
 
-## How I think about engineering
+## What I optimize for
 
 ```text
 Useful product  > clever prototype
@@ -38,25 +74,14 @@ Clear signal    > hidden complexity
 Measured change > confident guess
 ```
 
-## Toolbox
+## Tools I reach for
 
-<p>
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=22C55E" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-111827?style=flat-square&logo=opentelemetry&logoColor=F97316" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/LLM%20systems-111827?style=flat-square&logo=openai&logoColor=66E3C4" alt="LLM systems" />
-</p>
+`Python` · `TypeScript` · `Next.js` · `FastAPI` · `PostgreSQL` · `Docker` · `OpenTelemetry` · `LLM systems`
 
-## Activity snapshot
-
-This section is refreshed by the [GitHub Metrics](https://github.com/lowlighter/metrics) workflow in this repository.
+## Activity
 
 <p align="center">
   <img src="./github-metrics.svg" alt="GitHub activity, languages, calendar, and selected repositories" width="100%" />
 </p>
 
-<p align="center"><sub>Open to building thoughtful products, useful developer tools, and AI systems that hold up in production.</sub></p>
+<p align="center"><sub>Building thoughtful products, useful developer tools, and AI systems that hold up in production.</sub></p>
